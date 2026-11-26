@@ -1,0 +1,12 @@
+# Настройки сборки GitHub Pages (Jekyll).
+# Служебные файлы остаются в репозитории, но не публикуются на сайте.
+exclude:
+  - report.html
+  - "*.report.html"
+  - GEMINI.md
+  - file_analyzer.py
+  - copy_images.ps1
+  - skills-lock.json
+  - directives/
+  - yandex-metrica-mcp/
+  - SEO_аудит_ИКС_2026-11-27.md
