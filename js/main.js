@@ -390,7 +390,7 @@ document.addEventListener('DOMContentLoaded', () => {
     galleryItems.forEach(item => {
         const img = item.querySelector('img');
         if (img) {
-            galleryImages.push(img.src);
+            galleryImages.push(img.dataset.full || img.src);
         }
     });
 
