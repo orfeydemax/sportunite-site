@@ -462,30 +462,37 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // ---- Видео-карточки: Превью первого кадра + воспроизведение при наведении ----
-    document.querySelectorAll('.video-card').forEach(card => {
+    // ---- Видео-карточки: обложка из poster, видео грузится только при показе ----
+    // На компьютере играет при наведении, на телефоне — пока карточка на экране.
+    const canHover = window.matchMedia('(hover: hover)').matches;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const videoCards = document.querySelectorAll('.video-card');
+    videoCards.forEach(card => {
         const video = card.querySelector('video');
-        if (!video) return;
-
-        // Загружаем первый кадр: ставим currentTime, чтобы браузер отрендерил кадр
-        video.addEventListener('loadeddata', () => {
-            video.currentTime = 0.5; // Перемотка на 0.5 сек для захвата кадра
-        }, { once: true });
-
-        // После перемотки ставим паузу — видео покажет кадр
-        video.addEventListener('seeked', () => {
-            video.pause();
-        }, { once: true });
-
+        if (!video || !canHover) return;
         card.addEventListener('mouseenter', () => {
-            video.currentTime = 0;
             video.play().catch(() => { });
         });
-
         card.addEventListener('mouseleave', () => {
             video.pause();
         });
     });
+    if (!canHover && !reduceMotion && 'IntersectionObserver' in window) {
+        const videoObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                const video = entry.target;
+                if (entry.isIntersecting) {
+                    video.play().catch(() => { });
+                } else {
+                    video.pause();
+                }
+            });
+        }, { threshold: 0.6 });
+        videoCards.forEach(card => {
+            const video = card.querySelector('video');
+            if (video) videoObserver.observe(video);
+        });
+    }
 
     // ---- Интерактивная карта клубов (Leaflet) ----
     const mapCanvas = document.getElementById('map-canvas');

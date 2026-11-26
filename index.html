@@ -119,11 +119,11 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
 
-    <link rel="stylesheet" href="styles/main.css?v=1.0.7">
+    <link rel="stylesheet" href="styles/main.css?v=1.0.8">
 
     <!-- Scripts (Defer for performance) -->
     <script src="js/i18n.js" defer></script>
-    <script src="js/main.js?v=1.0.7" defer></script>
+    <script src="js/main.js?v=1.0.8" defer></script>
 </head>
 
 <body id="top">
@@ -140,7 +140,7 @@
     <header class="header" id="header">
         <div class="container header__inner">
             <a href="/" class="logo">
-                <img src="images/logotip.png"
+                <img src="images/logo-80.webp"
                     alt="SPORT UNITE" class="logo__img" width="40" height="40" fetchpriority="high">
                 <span class="logo__text">SPORT<span class="logo__accent">UNITE</span></span>
             </a>
@@ -706,29 +706,29 @@
 
             <div class="videos__grid" data-animate>
                 <div class="video-card">
-                    <video class="video-card__player" src="images/IMG_5010.MP4" muted playsinline loop
-                        preload="auto"></video>
+                    <video class="video-card__player" src="images/video-training.mp4" poster="images/video-training.webp" muted playsinline loop
+                        preload="none" width="360" height="640"></video>
                     <div class="video-card__info">
                         <span class="video-card__tag" data-i18n="video_tag_training">Тренировка</span>
                     </div>
                 </div>
                 <div class="video-card">
-                    <video class="video-card__player" src="images/IMG_5380.MP4" muted playsinline loop
-                        preload="auto"></video>
+                    <video class="video-card__player" src="images/video-sparring.mp4" poster="images/video-sparring.webp" muted playsinline loop
+                        preload="none" width="360" height="640"></video>
                     <div class="video-card__info">
                         <span class="video-card__tag" data-i18n="video_tag_sparring">Спарринг</span>
                     </div>
                 </div>
                 <div class="video-card">
-                    <video class="video-card__player" src="images/IMG_4328.MOV" muted playsinline loop
-                        preload="auto"></video>
+                    <video class="video-card__player" src="images/video-technique.mp4" poster="images/video-technique.webp" muted playsinline loop
+                        preload="none" width="360" height="640"></video>
                     <div class="video-card__info">
                         <span class="video-card__tag" data-i18n="video_tag_technique">Техника</span>
                     </div>
                 </div>
                 <div class="video-card">
-                    <video class="video-card__player" src="images/IMG_4329.MOV" muted playsinline loop
-                        preload="auto"></video>
+                    <video class="video-card__player" src="images/video-gym.mp4" poster="images/video-gym.webp" muted playsinline loop
+                        preload="none" width="360" height="640"></video>
                     <div class="video-card__info">
                         <span class="video-card__tag" data-i18n="video_tag_gym">Зал</span>
                     </div>
@@ -1286,7 +1286,7 @@
             <div class="footer__grid">
                 <div class="footer__brand">
                     <a href="/" class="logo logo--footer">
-                        <img src="images/logotip.png"
+                        <img src="images/logo-80.webp"
                             alt="SPORT UNITE" class="logo__img" loading="lazy" width="40" height="40">
                         <span class="logo__text">SPORT<span class="logo__accent">UNITE</span></span>
                     </a>
@@ -1444,13 +1444,7 @@
                     "closes": "21:00"
                 },
                 "priceRange": "150000-26000000 VND",
-                "currenciesAccepted": "VND",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "500",
-                    "bestRating": "5"
-                }
+                "currenciesAccepted": "VND"
             },
             {
                 "@type": "Organization",
@@ -1475,33 +1469,33 @@
                 "@type": "VideoObject",
                 "name": "Тренировка по ММА в Sport Unite",
                 "description": "Процесс тренировки и спаррингов в бойцовском клубе Sport Unite, Нячанг",
-                "thumbnailUrl": "https://sportunitevn.com/images/logotip.png",
+                "thumbnailUrl": "https://sportunitevn.com/images/video-training.webp",
                 "uploadDate": "2024-01-01T08:00:00+08:00",
-                "contentUrl": "https://sportunitevn.com/images/IMG_5010.MP4"
+                "contentUrl": "https://sportunitevn.com/images/video-training.mp4"
             },
             {
                 "@type": "VideoObject",
                 "name": "Тренировка по Боксу в Sport Unite",
                 "description": "Работа на лапах и мешках, постановка удара",
-                "thumbnailUrl": "https://sportunitevn.com/images/logotip.png",
+                "thumbnailUrl": "https://sportunitevn.com/images/video-sparring.webp",
                 "uploadDate": "2024-01-01T08:00:00+08:00",
-                "contentUrl": "https://sportunitevn.com/images/IMG_5380.MP4"
+                "contentUrl": "https://sportunitevn.com/images/video-sparring.mp4"
             },
             {
                 "@type": "VideoObject",
                 "name": "Грэпплинг и BJJ",
                 "description": "Отработка приемов бразильского джиу-джитсу на ковре",
-                "thumbnailUrl": "https://sportunitevn.com/images/logotip.png",
+                "thumbnailUrl": "https://sportunitevn.com/images/video-technique.webp",
                 "uploadDate": "2024-01-01T08:00:00+08:00",
-                "contentUrl": "https://sportunitevn.com/images/IMG_4328.MOV"
+                "contentUrl": "https://sportunitevn.com/images/video-technique.mp4"
             },
             {
                 "@type": "VideoObject",
                 "name": "Функциональный тренинг и ОФП",
                 "description": "Функциональная тренировка и развитие выносливости",
-                "thumbnailUrl": "https://sportunitevn.com/images/logotip.png",
+                "thumbnailUrl": "https://sportunitevn.com/images/video-gym.webp",
                 "uploadDate": "2024-01-01T08:00:00+08:00",
-                "contentUrl": "https://sportunitevn.com/images/IMG_4329.MOV"
+                "contentUrl": "https://sportunitevn.com/images/video-gym.mp4"
             }
         ]
     }
